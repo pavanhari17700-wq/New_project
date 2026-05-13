@@ -46,6 +46,7 @@ public class Createorganization_moduletest extends Baseclass {
 	 whenever we go for batch,group,parallel,cb we turn off listners because we given in suite level in xml code 
 	 
 	 */
+
 	
 
 		@Test(groups = "smoke",retryAnalyzer = listners.RetryAnalyse.class)
@@ -62,7 +63,7 @@ public class Createorganization_moduletest extends Baseclass {
 
 			//listners.Listners.test.log(Status.INFO, "fetching Random Intege");
 
-			UtilityObjectclass.getTest().log(Status.INFO, "fetching the Random Integer");
+			UtilityObjectclass.getTest().log(Status.INFO, "fetching  Random Integer");
 
 			
 			javautility jutil=new javautility();
@@ -70,7 +71,7 @@ public class Createorganization_moduletest extends Baseclass {
 			
 			// Get The Test Data From Excel File Using ExcelFileUtility
 			
-			UtilityObjectclass.getTest().log(Status.INFO, "fetching the  data from excel file");
+			UtilityObjectclass.getTest().log(Status.INFO, "fetching   data from excel file");
 
 			
 			ExcelFileUtility exc = new ExcelFileUtility();
