@@ -60,7 +60,7 @@ public class Baseclass {
 		//String browser = gf.propertyutlityfile("browser");
 		
 		//to fetch value in run time 
-		String browser = System.getProperty("browser");
+		String browser = System.getProperty("browser",gf.propertyutlityfile("browser"));
 		
 		//launch the browser
 		if(browser.equals("chrome"))
@@ -90,12 +90,12 @@ public class Baseclass {
 		
 		//to fetch value in run time 
 				
-		String url = System.getProperty("url");
-		String username = System.getProperty("username");
+		String url = System.getProperty("url",gf.propertyutlityfile("url"));
+		String username = System.getProperty("username",gf.propertyutlityfile("username"));
 
-		String password = System.getProperty("password");
+		String password = System.getProperty("password",gf.propertyutlityfile("password"));
 
-		String  timeouts= System.getProperty("timeouts");
+		String  timeouts= System.getProperty("timeouts",gf.propertyutlityfile("timeouts"));
 
 		
 		
