@@ -63,7 +63,7 @@ public class Createorganization_moduletest extends Baseclass {
 
 			//listners.Listners.test.log(Status.INFO, "fetching Random Intege");
 
-			UtilityObjectclass.getTest().log(Status.INFO, "fetching  Random Integer");
+			UtilityObjectclass.getTest().log(Status.INFO, "fetching    Random Integer");
 
 			
 			javautility jutil=new javautility();

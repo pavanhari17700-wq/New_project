@@ -1,0 +1,150 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="2" passed="2" failed="0" skipped="0">
+  <reporter-output>
+    <line>
+      <![CDATA[suite execution started -adv report configuration]]>
+    </line>
+    <line>
+      <![CDATA[connected with database]]>
+    </line>
+    <line>
+      <![CDATA[configured the parallel exe]]>
+    </line>
+    <line>
+      <![CDATA[Launching browser]]>
+    </line>
+    <line>
+      <![CDATA[Logged into the application]]>
+    </line>
+    <line>
+      <![CDATA[Logged out of the application]]>
+    </line>
+    <line>
+      <![CDATA[quitting the browser]]>
+    </line>
+    <line>
+      <![CDATA[Launching browser]]>
+    </line>
+    <line>
+      <![CDATA[Logged into the application]]>
+    </line>
+    <line>
+      <![CDATA[Logged out of the application]]>
+    </line>
+    <line>
+      <![CDATA[quitting the browser]]>
+    </line>
+    <line>
+      <![CDATA[close config of parallel exe]]>
+    </line>
+    <line>
+      <![CDATA[Disconnected with database]]>
+    </line>
+  </reporter-output>
+  <suite started-at="2026-05-15T11:24:40 IST" name="Suite" finished-at="2026-05-15T11:25:56 IST" duration-ms="75865">
+    <groups>
+      <group name="smoke">
+        <method signature="Createcontact_moduletest.CreateContact_Withlastname_test()[pri:0, instance:Contact_module.Createcontact_moduletest@359f7cdf]" name="CreateContact_Withlastname_test" class="Contact_module.Createcontact_moduletest"/>
+        <method signature="Createorganization_moduletest.Createorgname_With_Industery_Typetest()[pri:0, instance:Organization_module.Createorganization_moduletest@3e58a80e]" name="Createorgname_With_Industery_Typetest" class="Organization_module.Createorganization_moduletest"/>
+      </group> <!-- smoke -->
+    </groups>
+    <test started-at="2026-05-15T11:24:40 IST" name="Test" finished-at="2026-05-15T11:25:56 IST" duration-ms="75865">
+      <class name="Organization_module.Createorganization_moduletest">
+        <test-method is-config="true" signature="launchthebrowser()[pri:0, instance:Organization_module.Createorganization_moduletest@3e58a80e]" started-at="2026-05-15T11:25:15 IST" name="launchthebrowser" finished-at="2026-05-15T11:25:16 IST" duration-ms="947" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[Launching browser]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- launchthebrowser -->
+        <test-method is-config="true" signature="login()[pri:0, instance:Organization_module.Createorganization_moduletest@3e58a80e]" started-at="2026-05-15T11:25:16 IST" name="login" finished-at="2026-05-15T11:25:22 IST" duration-ms="6714" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[Logged into the application]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- login -->
+        <test-method signature="Createorgname_With_Industery_Typetest()[pri:0, instance:Organization_module.Createorganization_moduletest@3e58a80e]" started-at="2026-05-15T11:25:22 IST" name="Createorgname_With_Industery_Typetest" finished-at="2026-05-15T11:25:50 IST" duration-ms="27243" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Createorgname_With_Industery_Typetest -->
+        <test-method is-config="true" signature="logout()[pri:0, instance:Organization_module.Createorganization_moduletest@3e58a80e]" started-at="2026-05-15T11:25:50 IST" name="logout" finished-at="2026-05-15T11:25:56 IST" duration-ms="5973" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[Logged out of the application]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- logout -->
+        <test-method is-config="true" signature="quitthebrowser()[pri:0, instance:Organization_module.Createorganization_moduletest@3e58a80e]" started-at="2026-05-15T11:25:56 IST" name="quitthebrowser" finished-at="2026-05-15T11:25:56 IST" duration-ms="348" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[quitting the browser]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- quitthebrowser -->
+      </class> <!-- Organization_module.Createorganization_moduletest -->
+      <class name="Contact_module.Createcontact_moduletest">
+        <test-method is-config="true" signature="connectwithdb()[pri:0, instance:Contact_module.Createcontact_moduletest@359f7cdf]" started-at="2026-05-15T11:24:40 IST" name="connectwithdb" finished-at="2026-05-15T11:24:40 IST" duration-ms="468" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[connected with database]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- connectwithdb -->
+        <test-method is-config="true" signature="configParallelExe()[pri:0, instance:Contact_module.Createcontact_moduletest@359f7cdf]" started-at="2026-05-15T11:24:40 IST" name="configParallelExe" finished-at="2026-05-15T11:24:40 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[configured the parallel exe]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- configParallelExe -->
+        <test-method is-config="true" signature="launchthebrowser()[pri:0, instance:Contact_module.Createcontact_moduletest@359f7cdf]" started-at="2026-05-15T11:24:40 IST" name="launchthebrowser" finished-at="2026-05-15T11:24:41 IST" duration-ms="1381" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[Launching browser]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- launchthebrowser -->
+        <test-method is-config="true" signature="login()[pri:0, instance:Contact_module.Createcontact_moduletest@359f7cdf]" started-at="2026-05-15T11:24:42 IST" name="login" finished-at="2026-05-15T11:24:48 IST" duration-ms="6010" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[Logged into the application]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- login -->
+        <test-method signature="CreateContact_Withlastname_test()[pri:0, instance:Contact_module.Createcontact_moduletest@359f7cdf]" started-at="2026-05-15T11:24:48 IST" name="CreateContact_Withlastname_test" finished-at="2026-05-15T11:25:10 IST" duration-ms="22219" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- CreateContact_Withlastname_test -->
+        <test-method is-config="true" signature="logout()[pri:0, instance:Contact_module.Createcontact_moduletest@359f7cdf]" started-at="2026-05-15T11:25:10 IST" name="logout" finished-at="2026-05-15T11:25:14 IST" duration-ms="4737" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[Logged out of the application]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- logout -->
+        <test-method is-config="true" signature="quitthebrowser()[pri:0, instance:Contact_module.Createcontact_moduletest@359f7cdf]" started-at="2026-05-15T11:25:14 IST" name="quitthebrowser" finished-at="2026-05-15T11:25:15 IST" duration-ms="229" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[quitting the browser]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- quitthebrowser -->
+        <test-method is-config="true" signature="closeconfigpe()[pri:0, instance:Contact_module.Createcontact_moduletest@359f7cdf]" started-at="2026-05-15T11:25:56 IST" name="closeconfigpe" finished-at="2026-05-15T11:25:56 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[close config of parallel exe]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- closeconfigpe -->
+        <test-method is-config="true" signature="Disconnect_db()[pri:0, instance:Contact_module.Createcontact_moduletest@359f7cdf]" started-at="2026-05-15T11:25:56 IST" name="Disconnect_db" finished-at="2026-05-15T11:25:56 IST" duration-ms="9" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[Disconnected with database]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- Disconnect_db -->
+      </class> <!-- Contact_module.Createcontact_moduletest -->
+    </test> <!-- Test -->
+  </suite> <!-- Suite -->
+</testng-results>

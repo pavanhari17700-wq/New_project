@@ -38,23 +38,30 @@ public class Baseclass {
 	
 	public static WebDriver sdriver = null;
 	
-	@BeforeSuite
+	@BeforeSuite(alwaysRun =true)
 	public void connectwithdb() throws SQLException {
 		dbutil=new database_utility();
 		dbutil.getconnectwith_DB();
 		Reporter.log("connected with database",true);
 	}
 	
-	@BeforeTest
+	@BeforeTest(alwaysRun =true)
 	public void configParallelExe() {
 		Reporter.log("configured the parallel exe",true);
 	}
 	
 	//@Parameters("browser")   //only for cross browser    public void launchthebrowser(string browser) throws IOException {
-	@BeforeClass
+	@BeforeClass(alwaysRun =true)
 	public void launchthebrowser() throws IOException {
 		Reporter.log("Launching browser",true);
-		String browser = gf.propertyutlityfile("browser");
+		
+		
+		//fetch value in property file
+		//String browser = gf.propertyutlityfile("browser");
+		
+		//to fetch value in run time 
+		String browser = System.getProperty("browser");
+		
 		//launch the browser
 		if(browser.equals("chrome"))
 			driver = new ChromeDriver();
@@ -71,12 +78,27 @@ public class Baseclass {
 	}
 	
 	
-	@BeforeMethod
+	@BeforeMethod(alwaysRun =true)
 	public void login() throws IOException {
-		String url = gf.propertyutlityfile("url");
-		String username = gf.propertyutlityfile("username");
-		String password = gf.propertyutlityfile("password");
-		String timeouts = gf.propertyutlityfile("timeouts");
+		
+		//fetch data from property file
+//		String url = gf.propertyutlityfile("url");
+//		String username = gf.propertyutlityfile("username");
+//		String password = gf.propertyutlityfile("password");
+//		String timeouts = gf.propertyutlityfile("timeouts");
+//		
+		
+		//to fetch value in run time 
+				
+		String url = System.getProperty("url");
+		String username = System.getProperty("username");
+
+		String password = System.getProperty("password");
+
+		String  timeouts= System.getProperty("timeouts");
+
+		
+		
 		
 		wutil.Maximize_Browser(driver);
 		wutil.WaitForElement_implictly(driver, timeouts);
@@ -90,7 +112,7 @@ public class Baseclass {
 	}
 	
 	
-	@AfterMethod
+	@AfterMethod(alwaysRun =true)
 	public void logout() {
 		Homepom_page hom = new Homepom_page(driver);
 		wutil.MouserOverToElement(driver, hom.getAdminicon());
@@ -98,20 +120,20 @@ public class Baseclass {
 		Reporter.log("Logged out of the application",true);
 	}
 	
-	@AfterClass
+	@AfterClass(alwaysRun =true)
 	public void quitthebrowser() {
 		wutil.QuitTheBrowser(driver);
 		Reporter.log("quitting the browser",true);
 	}
 	
-	@AfterTest
+	@AfterTest(alwaysRun =true)
 	public void closeconfigpe() {
 		Reporter.log("close config of parallel exe",true);
 	}
 	
 	
 	
-	@AfterSuite
+	@AfterSuite(alwaysRun =true)
 	public void Disconnect_db() throws SQLException {
 		dbutil.disconnectwith_DB();
 		Reporter.log("Disconnected with database",true);

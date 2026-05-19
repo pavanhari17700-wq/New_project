@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [Suite]" guice-stage="DEVELOPMENT" verbose="0">
+  <listeners>
+    <listener class-name="listners.Listners"/>
+  </listeners>
+  <test thread-count="5" name="Test(failed)" verbose="0">
+    <groups>
+      <run>
+        <include name="smoke"/>
+      </run>
+    </groups>
+    <classes>
+      <class name="Organization_module.Createorganization_moduletest">
+        <methods>
+          <include name="closeconfigpe"/>
+          <include name="configParallelExe"/>
+          <include name="Disconnect_db"/>
+          <include name="login"/>
+          <include name="connectwithdb"/>
+          <include name="Createorgname_With_Industery_Typetest"/>
+          <include name="launchthebrowser"/>
+          <include name="quitthebrowser"/>
+          <include name="logout"/>
+        </methods>
+      </class> <!-- Organization_module.Createorganization_moduletest -->
+      <class name="Contact_module.Createcontact_moduletest">
+        <methods>
+          <include name="configParallelExe"/>
+          <include name="closeconfigpe"/>
+          <include name="Disconnect_db"/>
+          <include name="login"/>
+          <include name="connectwithdb"/>
+          <include name="quitthebrowser"/>
+          <include name="CreateContact_Withlastname_test"/>
+          <include name="launchthebrowser"/>
+          <include name="logout"/>
+        </methods>
+      </class> <!-- Contact_module.Createcontact_moduletest -->
+    </classes>
+  </test> <!-- Test(failed) -->
+</suite> <!-- Failed suite [Suite] -->
